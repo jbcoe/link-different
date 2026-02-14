@@ -1,0 +1,13 @@
+# C++
+*.d
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.dylib
+*.exe
+*.lib
+*.out
+*.app
+*.dSYM/

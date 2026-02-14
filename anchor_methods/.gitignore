@@ -1,0 +1,14 @@
+# Notebook generated files
+circle.cc
+circle.h
+main.cc
+shape.cc
+shape.h
+square.cc
+square.h
+
+# Build artifacts
+*.o
+*.out
+*.map
+.ipynb_checkpoints/
